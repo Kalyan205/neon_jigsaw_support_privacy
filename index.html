@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neon Jigsaw — Support</title>
+  <meta name="description" content="Support page for Neon Jigsaw (iOS & iPadOS)." />
+  <style>
+    :root{
+      --bg:#05040a;
+      --card:rgba(255,255,255,.06);
+      --stroke:rgba(255,255,255,.12);
+      --txt:rgba(255,255,255,.92);
+      --muted:rgba(255,255,255,.70);
+      --c1:#00e5ff;
+      --c2:#ff2bd6;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      color:var(--txt);
+      background:
+        radial-gradient(900px 500px at 15% 10%, rgba(0,229,255,.22), transparent 55%),
+        radial-gradient(800px 600px at 85% 30%, rgba(255,43,214,.18), transparent 60%),
+        radial-gradient(1200px 800px at 60% 100%, rgba(0,140,255,.16), transparent 55%),
+        var(--bg);
+      min-height:100vh;
+    }
+    .wrap{max-width:920px;margin:0 auto;padding:28px 16px 48px}
+    .hero{
+      border-radius:22px;
+      padding:22px 18px;
+      background:linear-gradient(135deg, rgba(0,229,255,.15), rgba(255,43,214,.10));
+      border:1px solid rgba(255,255,255,.10);
+      box-shadow:0 20px 60px rgba(0,0,0,.35);
+    }
+    h1{
+      margin:0 0 6px;
+      font-size:32px;
+      letter-spacing:.2px;
+      background:linear-gradient(90deg,var(--c1),var(--c2));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      text-shadow:0 0 24px rgba(0,229,255,.22);
+    }
+    .sub{margin:0;color:var(--muted);line-height:1.45}
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:14px;
+      margin-top:14px;
+    }
+    .card{
+      border-radius:18px;
+      padding:16px;
+      background:var(--card);
+      border:1px solid var(--stroke);
+      box-shadow:0 12px 40px rgba(0,0,0,.28);
+    }
+    .card h2{margin:0 0 8px;font-size:16px}
+    .card p{margin:0;color:var(--muted);line-height:1.55;font-size:14px}
+    a{color:var(--c1);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .pill{
+      display:inline-block;
+      margin-top:10px;
+      padding:10px 12px;
+      border-radius:14px;
+      background:linear-gradient(90deg, rgba(0,229,255,.22), rgba(255,43,214,.18));
+      border:1px solid rgba(255,255,255,.14);
+      color:var(--txt);
+      font-weight:600;
+    }
+    footer{margin-top:18px;color:var(--muted);font-size:12px}
+    code{background:rgba(255,255,255,.08);padding:2px 6px;border-radius:8px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>Neon Jigsaw — Support</h1>
+      <p class="sub">
+        Need help with Neon Jigsaw on iPhone or iPad? You’re in the right place.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Contact</h2>
+          <p>
+            Email us at:
+            <a href="mailto:dolaksoft@gmail.com">dolaksoft@gmail.com</a>
+            <br />
+            Please include your device model, iOS version, and a short description.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>Common Questions</h2>
+          <p>
+            • Puzzle not snapping? Move closer to the correct tile slot.<br/>
+            • Leaderboard not showing? Ensure Game Center is signed in.<br/>
+            • Ads still showing? If you purchased Pro, restore purchases in the app.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>About Pro Unlock</h2>
+          <p>
+            Pro is a one-time purchase that removes ads and enables premium content.
+            If Pro doesn’t activate, try <code>Restore Purchases</code>.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>Feedback & Requests</h2>
+          <p>
+            Have an idea for new neon images, modes, or features?
+            Email us — we actively improve the app.
+          </p>
+        </div>
+      </div>
+
+      <a class="pill" href="./privacy.html">View Privacy Policy</a>
+
+      <footer>
+        © <span id="y"></span> Neon Jigsaw. All rights reserved.
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
